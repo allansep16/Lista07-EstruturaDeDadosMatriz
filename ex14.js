@@ -1,0 +1,1 @@
+let m=[];let id=true;for(let r=0;r<3;r++){m[r]=[];for(let c=0;c<3;c++){m[r][c]=parseInt(prompt(`M[${r}][${c}]`));if((r===c && m[r][c]!==1) || (r!==c && m[r][c]!==0)) id=false;}}console.log(id? 'É identidade':'Não é identidade');

@@ -1,0 +1,1 @@
+let m=[];for(let r=0;r<4;r++){m[r]=[];for(let c=0;c<4;c++) m[r][c]=parseInt(prompt(`M[${r}][${c}]`));}for(let c=0;c<4;c++){let s=0;for(let r=0;r<4;r++) s+=m[r][c];console.log('Coluna',c,':',s);}

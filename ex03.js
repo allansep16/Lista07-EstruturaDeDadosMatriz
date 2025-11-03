@@ -1,0 +1,1 @@
+let m=[];for(let r=0;r<3;r++){m[r]=[];for(let c=0;c<3;c++) m[r][c]=parseInt(prompt(`M[${r}][${c}]`));}let s=0;for(let i=0;i<3;i++) s+=m[i][i];console.log('Soma diagonal =',s);

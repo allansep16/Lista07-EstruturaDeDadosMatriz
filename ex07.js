@@ -1,0 +1,1 @@
+let a=[];let b=[];for(let r=0;r<2;r++){a[r]=[];for(let c=0;c<2;c++) a[r][c]=parseInt(prompt(`A[${r}][${c}]`));}for(let r=0;r<2;r++){b[r]=[];for(let c=0;c<2;c++) b[r][c]=parseInt(prompt(`B[${r}][${c}]`));}let prod=[[0,0],[0,0]];for(let i=0;i<2;i++){for(let j=0;j<2;j++){for(let k=0;k<2;k++) prod[i][j]+=a[i][k]*b[k][j];}}console.log(prod[0].join(' '));console.log(prod[1].join(' '));

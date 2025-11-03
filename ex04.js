@@ -1,0 +1,1 @@
+let a=[];let b=[];for(let r=0;r<2;r++){a[r]=[];for(let c=0;c<2;c++) a[r][c]=parseInt(prompt(`A[${r}][${c}]`));}for(let r=0;r<2;r++){b[r]=[];for(let c=0;c<2;c++) b[r][c]=parseInt(prompt(`B[${r}][${c}]`));}let out='';for(let r=0;r<2;r++) out+= (a[r][0]+b[r][0])+' '+(a[r][1]+b[r][1])+ '\n';console.log(out);

@@ -1,0 +1,1 @@
+let vals=[];for(let r=0;r<3;r++){for(let c=0;c<3;c++) vals.push(parseInt(prompt(`M[${r}][${c}]`)));}console.log('Maior =',Math.max(...vals));

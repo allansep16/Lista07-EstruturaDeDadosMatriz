@@ -1,0 +1,1 @@
+let s=0;let cnt=0;for(let r=0;r<4;r++){for(let c=0;c<4;c++){s+=parseInt(prompt(`M[${r}][${c}]`));cnt++;}}console.log('Média =',s/cnt);

@@ -1,0 +1,1 @@
+let m=[];for(let r=0;r<3;r++){m[r]=[];for(let c=0;c<3;c++) m[r][c]=parseInt(prompt(`M[${r}][${c}]`));}let sym=true;for(let r=0;r<3;r++){for(let c=0;c<3;c++){if(m[r][c]!==m[c][r]) sym=false;}}console.log(sym? 'Simétrica':'Não simétrica');

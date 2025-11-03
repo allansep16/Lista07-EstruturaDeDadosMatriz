@@ -1,0 +1,1 @@
+let s=0;for(let r=0;r<2;r++){for(let c=0;c<2;c++) s+=parseInt(prompt(`M[${r}][${c}]`));}console.log('Soma =',s);

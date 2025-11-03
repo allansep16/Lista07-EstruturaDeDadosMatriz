@@ -1,0 +1,1 @@
+let m=[];for(let r=0;r<3;r++){m[r]=[];for(let c=0;c<3;c++) m[r][c]=parseInt(prompt(`M[${r}][${c}]`));}let prod=1;for(let i=0;i<3;i++) prod*=m[i][2-i];console.log('Produto =',prod);
